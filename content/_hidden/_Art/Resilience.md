@@ -16,6 +16,12 @@ date: 2020-09-02
 <img src="/_hidden/site%20images/paintings/intrinsic-resilience.png">
 </div>
 
+**Available as a fine art print**
+
+A reproduction of the original artwork.
+
+[Unframed Print](https://shop.theaspiringhuman.com/products/resilience) · [Framed Print](https://shop.theaspiringhuman.com/products/resilience-framed)
+
 <blockquote> <p><em> “Out of suffering have emerged the strongest souls; the most massive characters are seared with scars.”</em></p> <cite>— <a href="/_hidden/Sources/Quotes/Kahlil-Gibran">Kahlil Gibran</a></cite> </blockquote>
 
 <h2>About This Portrait</h2>

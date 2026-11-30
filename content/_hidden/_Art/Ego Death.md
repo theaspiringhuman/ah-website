@@ -15,6 +15,12 @@ date: 2022-04-01
 <img src="/_hidden/site%20images/paintings/ego-death-portrait.png" alt="Finished portrait of Ego Death">
 </div>
 
+**Available as a fine art print**
+
+A reproduction of the original artwork.
+
+[Unframed Print](https://shop.theaspiringhuman.com/products/ego-death) · [Framed Print](https://shop.theaspiringhuman.com/products/ego-death-framed)
+
 <blockquote>
 <p><em>"It is so disorienting to navigate life & interface with people without a solid sense of identity."</em></p>
 <cite>— January, 2024</cite>
