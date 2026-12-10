@@ -351,6 +351,24 @@ To [[trust]] again, after all these centuries, is a journey that might begin, fo
 
 ---
 
+"Usually, destructive pleasure-seeking behavior arises as an outburst of pent-up [[desire]], and not as the expression of [[authenticity|authentic]] desire. The Catholic priest pedophilia scandal shows us how healthy [[sexuality|sexual]] [[desire]] denied finds another way out. The same applies more generally. What are the consequences of the suppression of our urges toward [[creativity]], service, [[intimacy]], [[connection]], and play?[^9] What we call hedonism is a symptom of that suppression. Suppressing the symptom will only channel that desire-energy toward another, even more destructive, outlet, or it will express itself as cancer or some other disease." ^quote53
+
+**pg. 157
+
+---
+
+#### "The power of attention is much greater than the force of self-restraint... When we expand our scope of attention, we expand ourselves." ^quote54
+
+**pg. 157
+
+---
+
+"'To reduce something, one must deliberately expand it; to weaken something, one must deliberately strengthen it; to eliminate something, one must let it flourish.' Very often, it is only by achieving what we thought we wanted that we can realize that we didn't want it." ^quote55
+
+**pg. 158
+
+---
+
 [^1]: [[Collective Plague as Analogous to Markers of Psychological Thresholds]]
 
 [^2]: [[What's left that's sacred]]
@@ -366,3 +384,5 @@ To [[trust]] again, after all these centuries, is a journey that might begin, fo
 [^7]: [[On the interval of poverty]]
 
 [^8]: [[The in-between.canvas]]
+
+[^9]: [[Panic & the Cost of Repression]]

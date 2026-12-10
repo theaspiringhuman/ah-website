@@ -52,6 +52,9 @@ When the ego is at war with any or all of those realms, the instinctive world is
 
 >[!quote] ![[Belonging - Remembering Ourselves Home - Toko-pa Turner#^quote66]]
 
+---
+
+![[The More Beautiful World Our Hearts Know is Possible - Charles Eisenstein#^quote53]]
 
 ---
 
