@@ -369,6 +369,12 @@ To [[trust]] again, after all these centuries, is a journey that might begin, fo
 
 ---
 
+"'Situationism'... says that it is the totality of our internalized and external situation that determines our choices and [[belief|beliefs]]. In contrast, most people in our [[society]] hold the view of dispositionism, which says that people make decisions by the exercise of free will based on relatively stable dispositions or preferences. If someone does a good thing, says the dispositionist, it is probably because he is a good person. The situationist says no, that is an error--the 'fundamental attribution error.' A lot of careful research has been shown that people (in our [[society]]) consistently attribute situational influences to dispositional qualities, and consistently underestimate the effect of conditions on people's behavior." ^quote56
+
+**pg. 163
+
+---
+
 [^1]: [[Collective Plague as Analogous to Markers of Psychological Thresholds]]
 
 [^2]: [[What's left that's sacred]]
