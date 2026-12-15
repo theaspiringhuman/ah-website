@@ -375,6 +375,29 @@ To [[trust]] again, after all these centuries, is a journey that might begin, fo
 
 ---
 
+"Underneath the common agreement that the problem with the world is [[evil]][^10] and the solution to conquer it is an unmet psychological need for [[self-acceptance|self-approval]]." ^quote57
+
+**pg. 172
+
+---
+#### "Are you willing to take a look at how much of your [[belief]] system is a giant game of upholding a positive self-image?" ^quote58
+
+**pg. 175
+
+---
+
+"If constructing a positive self-image is the goal of our actions, then that is what we will achieve--no more, no less. We will walk through life congratulating ourselves for our superior ethics, deploring those who don't see the light, and resenting those who don't share our sacrifices. But the bleakness of our victory will grow increasingly apparent with time, as the world burns around us and our deeper need, to know beyond [[doubt]] that we are contributing to a more beautiful world, goes unmet." ^quote59
+
+**pg. 176
+
+---
+
+"The best victory, says Sun Tzu, is the one in which the losers don't realize they have lost. In the old story, we overcome [[evil]] and leave our enemies in the dust, wailing and gnashing their teeth. No more. Everyone is coming along for this ride. In the new story, we understand that everyone left behind impoverishes the destination. We wonder, 'What [[truth]] has this man been able to see from his perspective, that is invisible from mine?' We know that there must be something; that indeed, each of us occupies a different place in the matrix of all being precisely in order to contribute a unique experience to our evolving totality." ^quote60
+
+**pg. 200-201
+
+---
+
 [^1]: [[Collective Plague as Analogous to Markers of Psychological Thresholds]]
 
 [^2]: [[What's left that's sacred]]
@@ -392,3 +415,5 @@ To [[trust]] again, after all these centuries, is a journey that might begin, fo
 [^8]: [[The in-between.canvas]]
 
 [^9]: [[Panic & the Cost of Repression]]
+
+[^10]: [[The Problem of Evil]]
