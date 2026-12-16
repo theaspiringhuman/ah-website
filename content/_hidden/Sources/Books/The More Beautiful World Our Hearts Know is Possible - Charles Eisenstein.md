@@ -398,6 +398,12 @@ To [[trust]] again, after all these centuries, is a journey that might begin, fo
 
 ---
 
+"All of us have at one time or another been fortunate enough to witness generosity and to feel how it opens us. Nonetheless, if you are like me, you also harbor a voice that says, 'But what if it *isn't* okay? What if I give, and just get taken advantage of? What if I give, and have nothing left, and none takes care of me? Underneath these plaintive questions is another, even more profound: 'What if I am alone in the universe?' This is the primal [[fear]] of the separate self. In its logic, giving is insane. If I and the world are one, then what I do to the world, I do to myself--generosity is natural. But if I am separate from the world, there is no guarantee that anything I do will come back to me. I have to contrive it, I have to engineer an avenue of return, an assurance. If I give, I have to leverage some form of influence over the receiver, legal or emotional, to ensure I get paid back. At least I have to make sure other people see my generosity, so that they are impressed and I get a social return. You will recognize that this whole mindset is contrary to the spirit of the gift." ^quote61
+
+**pg. 204-205
+
+---
+
 [^1]: [[Collective Plague as Analogous to Markers of Psychological Thresholds]]
 
 [^2]: [[What's left that's sacred]]
