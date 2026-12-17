@@ -404,6 +404,13 @@ To [[trust]] again, after all these centuries, is a journey that might begin, fo
 
 ---
 
+"These questions 'What if no one takes care of me? What if it's not okay? What if I'm alone in the universe?' also underlie concerns that a philosophy of oneness or interbeing ignores the 'dark side.' When someone tries to get me to admit the existence of [[evil]], they are speaking from something [[pain|painful]]. I know it well, because it is in me too. It is a feeling of indignation, frustration, and helplessness. There is an implacable, malevolent Other out there, threaded through the entire universe, making it always a bit foolish to [[trust]], foolish to give, and never quite safe to [[love]]. Of course, we live in a world where that has often been our experience. No wonder we take it as a fundamental attribute of [[reality]], and see any denial of it as dangerously naive. But really what is happening is that we are projecting our experience onto [[reality]], and then, based on the projection we see, reifying it still further by acting within its logic.
+[[evil|Evil]] is not only a response to the perception of separation, it is also a product. How do we deal with this implacable, malevolent [[evil|Evil]]? Because force is the only language it understands, we are compelled to join it in force... (and) we become [[evil]] too. Human beings have been committing horrors for thousands of years in the name of conquering [[evil]]. The [[identity]] of [[evil]] keeps changing--the Turks! the Infidels! the bankers! the French! the Jews! the bourgeoisie! the terrorists!--but that mindset remains the same. As does the solution: force. As does the result: [[evil]]. Must we forever battle the image of our own delusion?" ^quote62
+
+**pg. 205
+
+---
+
 [^1]: [[Collective Plague as Analogous to Markers of Psychological Thresholds]]
 
 [^2]: [[What's left that's sacred]]
